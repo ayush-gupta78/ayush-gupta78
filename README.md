@@ -54,41 +54,11 @@ I'm a **2nd year Computer Science student** drawn to the kind of problems that s
 
 ## 🚀 Projects
 
-### 1. 📈 Statistical Arbitrage C++ Backtester
-
-A high-performance backtesting engine for statistical arbitrage strategies built entirely in **C++**.
-
-The system ingests historical market data, models pair relationships using cointegration analysis (Engle-Granger), generates long/short signals when spreads deviate from equilibrium, and runs full PnL simulations — with Python-side visualization and Jupyter-based analysis layered on top.
-
-**Stack:** `C++` · `Python` · `pandas` · `Jupyter` · `CMake`
-
-> *Quantitative finance meets systems programming — no black boxes.*
-
----
-
-### 2. 🏥 Hospital Management REST API
-
-A production-style **Spring Boot** REST API for hospital operations — patients, doctors, departments, appointments, insurance records, and role-based access control baked in from day one.
-
-Built with clean separation of concerns: controllers, DTOs, entities, and security config are all clearly divided. Uses **Spring Security** for auth, JPA for persistence, and Maven for build management.
-
-**Stack:** `Java` · `Spring Boot` · `Spring Security` · `JPA/Hibernate` · `Maven`
-
----
-
-### 3. 🔌 Network Programming Suite (Java)
-
-A collection of low-level networking projects exploring **TCP/UDP sockets** from first principles:
-
-- **1-to-1 Socket** — basic client-server chat
-- **Multiple TCP** — multi-client concurrent server
-- **UDP** — connectionless datagram communication
-- **HTTP Server** — raw HTTP request/response parsing
-- **REST API server** — lightweight RESTful interface
-
-All implemented in vanilla Java — no frameworks, no abstractions, just sockets and threads.
-
-**Stack:** `Java` · `Sockets` · `TCP/UDP` · `HTTP`
+- **[CIE — AI Codebase Intelligence Engine](https://github.com/ayush-gupta78/CIE)** · TypeScript, React, Three.js, Fastify. A local-first codebase explorer with interactive 2D and 3D maps. Follow statically verified file dependencies back to source and see which files might be affected by a change.
+- **[DiskSentry](https://github.com/ayush-gupta78/DiskSentry)** · Rust, Linux, SQLite. A CLI for figuring out what’s taking up disk space. Compare snapshots to spot growth, find deleted files that processes still hold open, and review cleanup suggestions without deleting anything.
+- **[Search Engine](https://github.com/ayush-gupta78/Search-Engine)** · Python, Beautiful Soup, BM25. A small search engine built from the basics: crawl pages, build an in-memory inverted index, and rank results with BM25 from the terminal.
+- **[Statistical Arbitrage Backtester](https://github.com/ayush-gupta78/Statistical-Arbitrage)** · C++, Python, CMake. An ongoing pairs-trading research project for NSE equities. Python prepares daily and intraday market data for analysis, and C++ handles backtesting.
+- **[Hospital Management REST API](https://github.com/ayush-gupta78/Hospital-Management-System)** · Java, Spring Boot, PostgreSQL. A backend for patients, doctors, appointments, and insurance records, with role-based JWT authentication and Spring Data JPA.
 
 ---
 
