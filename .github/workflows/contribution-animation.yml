@@ -1,0 +1,48 @@
+name: Contribution animation
+
+on:
+  pull_request:
+    paths:
+      - .github/workflows/contribution-animation.yml
+      - scripts/public-contributions.py
+      - space-shooter.gif
+  schedule:
+    - cron: '17 3 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-animation-${{ github.ref }}
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Fetch this year's public contribution calendar
+        run: python3 scripts/public-contributions.py "$GITHUB_REPOSITORY_OWNER" > "$RUNNER_TEMP/contributions.json"
+      - name: Render contribution animation
+        run: |
+          pipx run --spec gh-space-shooter==2.0.5 gh-space-shooter "$GITHUB_REPOSITORY_OWNER" \
+            --raw-input "$RUNNER_TEMP/contributions.json" --output space-shooter.gif --fps 50
+          test -s space-shooter.gif
+      - name: Publish refreshed GIF
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -- space-shooter.gif
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name='github-actions[bot]' \
+              -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+              commit -m 'chore: refresh contribution animation'
+          gh auth setup-git
+          git push origin HEAD:main
