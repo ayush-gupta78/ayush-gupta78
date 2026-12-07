@@ -92,33 +92,12 @@ All implemented in vanilla Java — no frameworks, no abstractions, just sockets
 
 ---
 
-## 📊 GitHub Stats
+## Contributions This Year
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=ayush-gupta78&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&border_color=A855F7&title_color=A855F7&icon_color=A855F7"/>
+[![Animated space shooter built from Ayush's GitHub contributions this calendar year](space-shooter.gif)](https://github.com/ayush-gupta78#year-list-container)
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayush-gupta78&layout=compact&langs_count=8&theme=tokyonight&border_color=A855F7&title_color=A855F7"/>
-
-</div>
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=ayush-gupta78&theme=tokyonight&border=A855F7&ring=A855F7&fire=FF6B6B&currStreakLabel=A855F7" />
-
-</div>
-
----
-
-<div align="center">
-
-### 🌱 Currently Learning
-
-```
-Machine Learning → Neural nets, gradient descent, and why my loss never converges
-Rust             → Lifetimes, ownership, and the borrow checker judging my past decisions
-```
-
-*Thanks for stopping by — feel free to poke around the repos.*
+<sub>Animation by <a href="https://github.com/czl9707/gh-space-shooter">gh-space-shooter</a>.</sub>
 
 </div>
